@@ -1,0 +1,250 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 14pt;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #1c1c1c;
+  padding: 1%;
+  color: #e0e0e0;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-block: 2vh;
+  color: #e0e0e0;
+}
+
+.main-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 15px;
+
+  margin-block: auto;
+  background-color: #252525;
+  min-width: 100%;
+  font-size: 0.8rem;
+  border: 1px solid #444;
+}
+
+.main-table tr:first-child th:first-child {
+  border-top-left-radius: 15px;
+}
+.main-table tr:first-child th:last-child {
+  border-top-right-radius: 15px;
+}
+.main-table tr:last-child td:first-child {
+  border-bottom-left-radius: 15px;
+}
+.main-table tr:last-child td:last-child {
+  border-bottom-right-radius: 15px;
+}
+
+.main-table th,
+.main-table td {
+  padding: 1vh 1vw;
+  text-align: center;
+  border: 1px solid #444;
+  width: fit-content;
+  color: #e0e0e0;
+}
+
+.main-table th {
+  background-color: #333;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.main-table tr:nth-child(even) {
+  background-color: #252525;
+}
+
+.main-table tr:hover {
+  background-color: #333333;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: start;
+}
+
+.btn {
+  padding: 5% 10%;
+  margin: 5%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-add {
+  padding: 1% 2%;
+  margin-bottom: 1vh;
+  margin-top: 0;
+  margin-inline: auto;
+  background-color: #0066cc;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+.btn-add:hover {
+  background-color: #0055aa;
+}
+
+.btn-edit {
+  background-color: #666;
+}
+
+.btn-edit:hover {
+  background-color: #555;
+}
+
+.btn-delete {
+  background-color: #cc3333;
+}
+
+.btn-delete:hover {
+  background-color: #aa2222;
+}
+
+.btn-status {
+  cursor: pointer;
+  border: none;
+  margin-inline: 0;
+  padding-block: 7%;
+  padding-inline: 3%;
+  font-size: 0.8rem;
+}
+
+.btn-status:hover {
+  background-color: #d4d4d4;
+}
+
+.dropdown {
+  position: relative;
+  height: fit-content;
+}
+
+.dropdown:hover .status-list {
+  display: block;
+}
+
+.status-list {
+  display: none;
+  position: absolute;
+  z-index: 1000;
+  width: fit-content;
+}
+
+.status-list a {
+  color: black;
+  text-decoration: none;
+  padding-block: 5%;
+  margin-block: 2%;
+  display: block;
+  border-radius: 5px;
+}
+
+.status-list a:nth-child(1),
+.btn-reset {
+  background-color: #666;
+}
+
+.status-list a:nth-child(1):hover,
+.btn-reset:hover {
+  background-color: #555;
+}
+
+.status-list a:nth-child(2),
+.btn-cancel {
+  background-color: #cc3333;
+}
+
+.status-list a:nth-child(2):hover,
+.btn-cancel:hover {
+  background-color: #aa2222;
+}
+
+.status-list a:nth-child(3),
+.btn-submit {
+  background-color: #0066cc;
+}
+
+.status-list a:hover,
+.btn-submit:hover {
+  background-color: #0055aa;
+}
+
+
+.btn-reset,
+.btn-cancel,
+.btn-submit {
+  cursor: pointer;
+  padding: 5px 10px;
+  margin: 0 10px 0 0;
+  border: none;
+  border-radius: 4px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.form-group {
+  margin-block: 1vh;
+}
+
+.form-group textarea,
+.form-group input {
+  width: 80vw;
+  padding: 0.2rem 0.5rem;
+}
+
+.form-group select {
+  padding: 0.2rem 0.5rem;
+}
+
+.form-group textarea,
+.form-group input,
+.form-group select {
+  border: 1px solid #444;
+  border-radius: 4px;
+  outline: none;
+  background-color: #333;
+  color: #e0e0e0;
+  padding: 5px;
+}
+
+.form-group select option {
+  margin-block: 1vh;
+}
+
+.form-group select option:nth-child(1) {
+  background-color: #80eb5f;
+}
+
+.form-group select option:nth-child(2) {
+  background-color: #ffd452;
+}
+
+.form-group select option:nth-child(3) {
+  background-color: #ff7458;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: #ccc;
+}
